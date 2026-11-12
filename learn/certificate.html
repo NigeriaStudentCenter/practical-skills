@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Certificate | BSOE Practical Skills Academy</title>
+<style>
+body{margin:0;background:#eef2ef;font:16px/1.5 Georgia,serif;color:#183c32}
+.bar{background:#183c32;color:#fff;padding:12px 20px;font:bold 14px Arial,sans-serif;letter-spacing:.04em}
+main{max-width:860px;margin:24px auto;padding:0 16px}
+.cert{background:#fff;border:8px double #b99436;padding:44px 36px;text-align:center}
+.cert h1{font-size:clamp(26px,4.5vw,40px);margin:8px 0 4px;color:#183c32}
+.org{font:bold 13px Arial,sans-serif;letter-spacing:.14em;color:#8a6d1d}
+.name{font-size:clamp(28px,5vw,44px);border-bottom:2px solid #b99436;display:inline-block;padding:0 18px;margin:18px 0}
+.small{font:13px/1.5 Arial,sans-serif;color:#456}
+.id{font:bold 15px Arial,sans-serif;letter-spacing:.06em}
+.btn{background:#183c32;color:#fff;border:0;border-radius:8px;padding:10px 18px;font:15px Arial,sans-serif;cursor:pointer;margin-top:14px}
+.bad{color:#a11;font:16px Arial,sans-serif;text-align:center;padding:40px}
+@media print{.bar,.btn{display:none}body{background:#fff}main{margin:0;max-width:none}}
+</style></head><body>
+<div class="bar">BSOE · PRACTICAL SKILLS ACADEMY · CERTIFICATE CHECK</div>
+<main><div id="out" class="bad">Checking certificate…</div><p style="text-align:center"><button class="btn" id="print" hidden onclick="window.print()">Print or save as PDF</button></p></main>
+<script src="config.js"></script>
+<script>
+(async function(){
+ const C=window.COURSE_CONFIG,out=document.getElementById('out'),id=(new URLSearchParams(location.search).get('id')||'').trim().toUpperCase();
+ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const fail=()=>{out.className='bad';out.textContent='This certificate could not be verified. Check the certificate ID and try again.'};
+ if(!/^BSOE-[0-9A-Z]{4}-[0-9A-Z]{4}-[0-9A-Z]{4}$/.test(id)){fail();return}
+ try{
+  const r=await fetch(C.api+'/certificate/'+encodeURIComponent(id));if(!r.ok){fail();return}
+  const d=await r.json(),when=new Date(d.issuedAt).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+  out.className='cert';
+  out.innerHTML='<div class="org">BRITISH SCHOOL OF OUTDOOR EDUCATION · PRACTICAL SKILLS ACADEMY</div><h1>Certificate of Completion</h1><p class="small">This certifies that</p><div class="name">'+esc(d.holderName)+'</div><p>has completed the online course</p><h2>'+esc(d.courseTitle)+'</h2><p>and passed its knowledge assessment ('+esc(d.score)+' correct at first attempt).</p><p class="small">Issued '+esc(when)+'</p><p class="id">Certificate ID: '+esc(d.id)+'</p><p class="small">Verify at '+esc(location.origin+location.pathname+'?id='+d.id)+'</p><p class="small" style="margin-top:22px">This certificate records completion of an online course and its knowledge assessment. It is not a trade licence, not a Pearson qualification, and does not by itself verify practical or on-site competence.</p>';
+  document.getElementById('print').hidden=false;
+ }catch{fail()}
+})();
+</script></body></html>
