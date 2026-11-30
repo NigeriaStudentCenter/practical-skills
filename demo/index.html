@@ -155,14 +155,44 @@ table.cov{margin-top:22px;font-variant-numeric:tabular-nums}.cov th:nth-child(n+
 .ready{border:1px solid var(--moss);border-radius:12px;padding:14px;display:grid;gap:10px;color:#e9f1ec}.ready[hidden]{display:none}.ready div{display:flex;gap:10px;flex-wrap:wrap}
 @media(max-width:860px){.qa{grid-template-columns:1fr}.plan{grid-template-columns:1fr 1fr}.reach.g3{grid-template-columns:1fr}}
 @media(max-width:560px){.plan{grid-template-columns:1fr}.measure{columns:1}.cov th:nth-child(2),.cov td:nth-child(2){display:none}.cov th,.cov td{padding-inline:5px;font-size:12px}}
-</style></head><body>
+
+/* phones and small tablets */
+.menubtn,.mmenu{display:none}
+.demo2>*{min-width:0}.phone{max-width:100%}.fs{min-width:0}
+@media(max-width:860px){.demo2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){
+  .menubtn{display:inline-flex;align-items:center;margin-left:auto;min-height:44px;padding:0 14px;font:inherit;font-size:14px;font-weight:700;color:#fff;background:#1c3327;border:1px solid #2f5a42;border-radius:10px;cursor:pointer;white-space:nowrap}
+  nav.top .links{display:none}
+  .mmenu:not([hidden]){display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px 16px 16px;border-top:1px solid #223a2e;max-height:calc(100vh - 70px);max-height:calc(100dvh - 70px);overflow-y:auto}
+  .mmenu a{display:flex;align-items:center;min-height:46px;padding:0 12px;border-radius:10px;background:#14271e;color:#e9f1ec;font-weight:600;font-size:14.5px;text-decoration:none}
+}
+@media(max-width:720px){
+  .nsqchip{display:inline-flex;align-items:center;min-height:38px;padding:4px 13px}
+  .nsqrow small,.vcard small{font-size:12.5px}.tag{font-size:12px}
+  .chipsq button{min-height:44px}
+  details{padding:4px 16px}summary{padding:12px 0}details[open] summary{margin-bottom:0}
+  .reach span{flex-wrap:wrap}.reach a,.reach button{display:inline-flex;align-items:center;min-height:44px;padding:0 16px}.reach a{border:1px solid #2f5a42;border-radius:99px;text-decoration:none}
+  .stick span{min-width:0}.stick .btn{flex:0 0 auto;min-height:44px}
+}
+@media(max-width:560px){
+  section{padding:48px 0}.wrap{padding:0 16px}
+  .hero{padding:26px 0 36px}.hero .wrap{display:flex;flex-direction:column}
+  .hero h1{font-size:32px}.hero .lede{font-size:16px;order:2}.hero .ctas{order:1;gap:10px;margin-bottom:20px}.hero .ctas .btn{flex:1 1 140px}.hero .ctas .btn:first-child{flex-basis:100%}
+  .hero .stats{order:3}.hero .wall{order:4;flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;-webkit-overflow-scrolling:touch}.wall li{flex:0 0 auto;white-space:nowrap}
+  .stat{padding:12px}.stat b{font-size:26px}
+  .ctabs{display:grid;grid-template-columns:1fr 1fr}.ctab{min-height:48px;padding:6px 10px;font-size:13px;border-radius:12px}
+  .flow{grid-template-columns:1fr 1fr}.fs{min-height:56px}
+}
+</style><meta name="theme-color" content="#0d1a14"><meta property="og:type" content="website"><meta property="og:url" content="https://skills.bsoedu.org/demo/"><meta property="og:title" content="3,086 videos. 26 trades. BSOE Practical Skills Studios"><meta property="og:description" content="Built from NBTE’s National Skills Qualification documents. See the coverage, the 70:30 fit and a 30-day pilot plan."><meta property="og:image" content="https://skills.bsoedu.org/demo/videos/schools_nbte.jpg"></head><body>
 <nav class="top"><div class="wrap">
   <div class="logo">BSOE <b>Practical Skills</b> × EstateCopilot</div>
   <div class="links">
     <a href="#impact">Watch</a><a href="#coverage">NBTE coverage</a><a href="#blend">70:30</a><a href="#whynow">Why now</a><a href="#questions">Your questions</a><a href="#partners">NBTE &amp; centres</a><a href="#pilot">30-day pilot</a><a href="#courses">Trade courses</a><a href="#simulate">Try a lesson</a><a href="#getstarted">Deployment</a>
     <a class="keep btn sm" href="#contact" style="color:#1b1103;margin-left:6px">Start a pilot</a>
   </div>
-</div></nav>
+  <button type="button" class="menubtn" aria-expanded="false" aria-controls="mmenu">☰ Menu</button>
+</div>
+<div class="mmenu" id="mmenu" hidden><a href="#impact">Watch</a><a href="#coverage">NBTE coverage</a><a href="#blend">70:30</a><a href="#whynow">Why now</a><a href="#questions">Your questions</a><a href="#partners">NBTE &amp; centres</a><a href="#pilot">30-day pilot</a><a href="#courses">Trade courses</a><a href="#watch">Task videos</a><a href="#simulate">Try a lesson</a><a href="#getstarted">Deployment</a><a href="#contact">Contact</a></div></nav>
 
 <header class="hero"><div class="wrap">
   <div class="eyebrow" style="color:var(--amber)">For NBTE, technical colleges, training centres and skills programmes</div>
@@ -1359,32 +1389,32 @@ SIMS.solar = [
 (function () {
   var fl = document.getElementById('flow'), panes = document.getElementById('flowpanes'), note = document.getElementById('flownote'); if (!fl) return;
   var STEPS = [
-    { t: 'Request', s: 'Customer', hl: 0,
+    { t: 'Request', who: 'Customer', hl: 0,
       c: ['Chidi, Lagos', 'My AC in the bedroom blows warm air.', '[📷 photo attached]', 'Finds: AC technicians near you · verified'],
       a: ['New job near you', 'AC not cooling, Ikeja. 2.1 km away.', 'Customer posted 3 minutes ago.'],
       s: ['Nothing yet', 'Suppliers only see a request once the artisan asks for prices.'],
       n: 'The customer finds a verified technician by trade and area. The graduate\'s certificate and ID check show on their profile.', st: 'live' },
-    { t: 'Diagnose', s: 'Artisan', hl: 1,
+    { t: 'Diagnose', who: 'Artisan', hl: 1,
       c: ['Waiting for the technician', 'Tola has accepted your request.'],
       a: ['Photo diagnosis', 'Likely: low refrigerant or dirty filter.', 'Check first: filter, coil, then gauges.', 'STOP: do not discharge refrigerant. Qualified handling only.'],
       s: ['Nothing yet'],
       n: 'The diagnosis helps the artisan work out the likely cause and the checks to make. Safety stops are enforced by code, not by the AI\'s mood. Beta for most trades.', st: 'beta' },
-    { t: 'Quote parts', s: 'Artisan', hl: 1,
+    { t: 'Quote parts', who: 'Artisan', hl: 1,
       c: ['Tola is arranging parts for your job.'],
       a: ['Parts list', 'Capacitor 35 µF · Contactor 2-pole · Filter set', 'Tap: get prices from suppliers'],
       s: ['New request from Tola', '3 line items · Ikeja delivery', 'Reply with your price and delivery time'],
       n: 'The artisan sends the parts list to suppliers with one tap. Suppliers reply with price and delivery on their phones.', st: 'live' },
-    { t: 'Compare', s: 'Artisan', hl: 1,
+    { t: 'Compare', who: 'Artisan', hl: 1,
       c: ['Tola is arranging parts for your job.'],
       a: ['3 quotes in', 'Supplier A · ₦23,500 · same day', 'Supplier B · ₦21,800 · next day', 'Supplier C · ₦25,200 · today (4 pm)', 'Illustrative prices'],
       s: ['Your quote sent', 'Supplier B · ₦21,800 · next day', 'Waiting for the artisan'],
       n: 'Quotes appear side by side with the supplier\'s rating. The artisan picks one. Prices shown here are illustrative.', st: 'live' },
-    { t: 'Do the job', s: 'Artisan', hl: 1,
+    { t: 'Do the job', who: 'Artisan', hl: 1,
       c: ['Job in progress', 'Tola will arrive tomorrow, 10 am.'],
       a: ['Job accepted', 'Parts ordered from Supplier B.', 'Arrive: tomorrow, 10 am', 'Job notes and photos saved'],
       s: ['Order confirmed', 'Pack parts, deliver to Ikeja.'],
       n: 'The work is done by the graduate, supervised by their own skill and the safety rules they learned in Module 1. In-app escrow and payments are built but switched off for now: customers pay the artisan directly.', st: 'beta' },
-    { t: 'Rate', s: 'Everyone', hl: 0,
+    { t: 'Rate', who: 'Everyone', hl: 0,
       c: ['How was Tola?', '★★★★★ Arrived on time, fixed it.', '[Submit rating]'],
       a: ['New rating: 5 ★', 'Jobs this month: 7', 'Reputation grows with every job.'],
       s: ['Supplier rating: 4.8 ★', 'On-time delivery noted.'],
@@ -1393,7 +1423,7 @@ SIMS.solar = [
   var cur = 0;
   function ps(title, lines, on) { return '<div class="pane' + (on ? ' hl' : '') + '"><h4>' + title + '</h4><b>' + lines[0] + '</b>' + lines.slice(1).map(function (l) { return '<p style="margin:6px 0;font-size:14px">' + l + '</p>'; }).join('') + '</div>'; }
   function render() {
-    fl.innerHTML = STEPS.map(function (s, i) { return '<button class="fs" role="tab" aria-selected="' + (i === cur) + '" data-i="' + i + '">' + (i + 1) + '. ' + s.t + '<small>' + s.s + '</small></button>'; }).join('');
+    fl.innerHTML = STEPS.map(function (s, i) { return '<button class="fs" role="tab" aria-selected="' + (i === cur) + '" data-i="' + i + '">' + (i + 1) + '. ' + s.t + '<small>' + s.who + '</small></button>'; }).join('');
     var s = STEPS[cur];
     panes.innerHTML = ps('👤 Customer sees', s.c, cur === 0 || cur === 5) + ps('🔧 Graduate artisan sees', s.a, cur >= 1 && cur <= 4) + ps('📦 Supplier sees', s.s, cur === 2 || cur === 3);
     note.innerHTML = '<b>Step ' + (cur + 1) + ' of 6: ' + s.t + '.</b> ' + s.n + ' <span class="tag ' + s.st + '">' + (s.st === 'live' ? 'Live' : 'Beta') + '</span>' +
@@ -1468,6 +1498,16 @@ SIMS.solar = [
   document.getElementById('copyreq').addEventListener('click', function () { copy(msg()); });
   var stick = document.querySelector('.stick'), hero = document.querySelector('.hero');
   if ('IntersectionObserver' in window && stick) new IntersectionObserver(function (en) { en.forEach(function (x) { stick.classList.toggle('show', !x.isIntersecting); }); }).observe(hero);
+})();
+
+/* phone menu */
+(function () {
+  var b = document.querySelector('.menubtn'), m = document.getElementById('mmenu'); if (!b || !m) return;
+  function set(open) { m.hidden = !open; b.setAttribute('aria-expanded', open); b.textContent = open ? '✕ Close' : '☰ Menu'; }
+  b.addEventListener('click', function () { set(m.hidden); });
+  m.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) { set(false); b.focus(); } });
+  document.addEventListener('click', function (e) { if (!m.hidden && !e.target.closest('nav.top')) set(false); });
 })();
 
 </script></body></html>
