@@ -61,7 +61,7 @@ footer a{color:var(--accent)}
   <p class="label" id="chl">Chapters</p>
   <div class="chap" id="chap"></div>
   <p class="note warn" id="silent" hidden></p>
-  <footer><span id="draft"></span><span>Registration is free. Your details are used only to contact you about the part you choose. · British School of Outdoor Education · <a href="mailto:john@bsoedu.org">john@bsoedu.org</a></span></footer>
+  <footer><span id="draft"></span><span>Registration is free. Training and the landlord service are paid, and we will contact you with details. Your details are used only to contact you about the part you choose. · British School of Outdoor Education · <a href="mailto:john@bsoedu.org">john@bsoedu.org</a></span></footer>
 </div>
 <script src="manifest.js"></script>
 <script>
@@ -74,7 +74,7 @@ footer a{color:var(--accent)}
     var D = M[l], idx = keepIdx == null ? 0 : keepIdx, was = play != null ? play : (!v.paused && !v.ended);
     cur = l; document.documentElement.lang = l === 'ha' ? 'ha' : l === 'yo' ? 'yo' : l === 'ig' ? 'ig' : 'en';
     [].forEach.call($('tabs').children, function (b) { b.setAttribute('aria-selected', b.dataset.l === l); b.tabIndex = b.dataset.l === l ? 0 : -1; });
-    $('h1').textContent = D.ui.title; $('lead').textContent = D.ui.lead; $('free').textContent = D.ui.free; $('draft').textContent = D.ui.draft; $('chl').textContent = D.ui.chapters; $('nowl').textContent = D.ui.now || 'Now showing';
+    $('h1').textContent = D.ui.title; $('lead').textContent = D.ui.lead; $('free').textContent = D.ui.free + ' ' + (D.ui.paid || ''); $('draft').textContent = D.ui.draft; $('chl').textContent = D.ui.chapters; $('nowl').textContent = D.ui.now || 'Now showing';
     document.title = D.ui.title + ' | BSOE Practical Skills';
     var r = $('reg'); r.textContent = D.ui.register + ' ➜'; r.href = joinUrl(l); over.href = joinUrl(l); over.setAttribute('aria-label', D.ui.register);
     $('chap').innerHTML = ''; D.chapters.forEach(function (c, i) { var b = document.createElement('button'); b.type = 'button'; b.innerHTML = '<i></i>'; b.firstChild.textContent = i + 1; b.appendChild(document.createTextNode(c)); b.onclick = function () { v.currentTime = D.scenes[i].t0 + 0.05; v.play().catch(function () {}); }; $('chap').appendChild(b); });
