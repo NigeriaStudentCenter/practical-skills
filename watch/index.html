@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Learn the trade. Prove your skill. Get the work. | BSOE Practical Skills</title>
+<meta name="description" content="Plumbing, electrical installation and masonry: animated videos, simulations, an app for the job and a marketplace for work. In English, Hausa, Yoruba and Igbo.">
+<link rel="canonical" href="https://skills.bsoedu.org/watch/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="BSOE Practical Skills">
+<meta property="og:title" content="Learn the trade. Prove your skill. Get the work. | BSOE Practical Skills"><meta property="og:description" content="Plumbing, electrical installation and masonry, on one portal built on the NSQ."><meta property="og:url" content="https://skills.bsoedu.org/watch/">
+<meta property="og:image" content="https://skills.bsoedu.org/watch/en.jpg"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Learn the trade. Prove your skill. Get the work. | BSOE Practical Skills"><meta name="twitter:description" content="Plumbing, electrical installation and masonry, on one portal built on the NSQ."><meta name="twitter:image" content="https://skills.bsoedu.org/watch/en.jpg">
+<style>
+:root{--bg:#0d1a14;--panel:#14271e;--line:#2b5342;--fg:#eef5f0;--mute:#a9c0b3;--accent:#e8962e;--accent-fg:#1b1103;color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 40px}
+.wrap{max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+.brand{display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:700;font-size:15px;color:var(--mute)}
+.brand b{color:var(--accent)}
+h1{margin:0;font-size:clamp(26px,4.6vw,42px);line-height:1.12;letter-spacing:-.015em;text-wrap:balance}
+.lead{margin:6px 0 0;color:var(--mute);font-size:clamp(16px,2.2vw,19px);max-width:62ch}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tabs button{appearance:none;border:1px solid var(--line);background:var(--panel);color:var(--fg);font:inherit;font-weight:700;padding:10px 18px;border-radius:99px;cursor:pointer;min-height:44px}
+.tabs button[aria-selected=true]{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.tabs button:focus-visible,.chap button:focus-visible,a:focus-visible,video:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.player{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#000;aspect-ratio:16/9}
+.player video{display:block;width:100%;height:100%;background:#000}
+.over{position:absolute;display:none;border-radius:14px;box-shadow:0 0 0 4px rgba(232,150,46,.55);animation:pulse 1.6s ease-in-out infinite;cursor:pointer}
+.over.on{display:block}
+@keyframes pulse{50%{box-shadow:0 0 0 10px rgba(232,150,46,.15)}}
+@media (prefers-reduced-motion:reduce){.over{animation:none}}
+.now{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.now .t{display:flex;flex-direction:column;min-width:0}.now small{color:var(--mute);font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.now strong{font-size:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 22px;border-radius:12px;font-weight:800;text-decoration:none;font-size:17px;border:2px solid var(--accent);color:var(--fg);background:transparent}
+.btn.primary{background:var(--accent);color:var(--accent-fg)}
+.btn.primary.big{font-size:20px;padding:14px 30px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.cta-row span{color:var(--mute)}
+.chap{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+.chap button{flex:0 0 auto;appearance:none;border:1px solid var(--line);background:var(--panel);color:var(--mute);font:inherit;font-size:14px;font-weight:600;padding:8px 14px;border-radius:10px;cursor:pointer;min-height:40px;white-space:nowrap}
+.chap button[aria-current=true]{border-color:var(--accent);color:var(--fg)}
+.chap button i{font-style:normal;color:var(--accent);margin-right:6px;font-weight:800}
+.label{margin:0 0 -8px;color:var(--mute);font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.note{color:var(--mute);font-size:14px;margin:0}
+.note.warn{color:#ffd9a0}
+footer{color:var(--mute);font-size:13px;display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--line);padding-top:14px}
+footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><span><b>BSOE</b> Practical Skills × EstateCopilot</span><span id="plan">Plumbing · Electrical · Masonry</span></div>
+  <div><h1 id="h1">Learn the trade. Prove your skill. Get the work.</h1><p class="lead" id="lead"></p></div>
+  <div class="tabs" role="tablist" aria-label="Language" id="tabs"></div>
+  <div class="player" id="player">
+    <video id="v" controls playsinline preload="metadata"></video>
+    <a class="over" id="over" target="_blank" rel="noopener" aria-label="Register"></a>
+  </div>
+  <div class="now"><div class="t"><small id="nowl">Now showing</small><strong id="nowt"></strong></div><div class="cta-row" id="ctx"></div></div>
+  <div class="cta-row"><a class="btn primary big" id="reg" target="_blank" rel="noopener" href="#"></a><span id="free"></span></div>
+  <p class="label" id="chl">Chapters</p>
+  <div class="chap" id="chap"></div>
+  <p class="note warn" id="silent" hidden></p>
+  <footer><span id="draft"></span><span>Registration is free. Your details are used only to contact you about the part you choose. · British School of Outdoor Education · <a href="mailto:john@bsoedu.org">john@bsoedu.org</a></span></footer>
+</div>
+<script src="manifest.js"></script>
+<script>
+(function () {
+  var M = window.MARKET, ORDER = ['en', 'ha', 'yo', 'ig'].filter(function (l) { return M[l]; }), cur = null;
+  var $ = function (id) { return document.getElementById(id); }, v = $('v'), over = $('over');
+  function joinUrl(l) { var c = (new URLSearchParams(location.search).get('s') || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 12); return M[l].links.join + '?s=video-' + l + (c ? '-' + c : ''); }
+  function sceneAt(t) { var s = M[cur].scenes, i = 0; for (var k = 0; k < s.length; k++) if (t >= s[k].t0 - 0.01) i = k; return i; }
+  function setLang(l, keepIdx, play) {
+    var D = M[l], idx = keepIdx == null ? 0 : keepIdx, was = play != null ? play : (!v.paused && !v.ended);
+    cur = l; document.documentElement.lang = l === 'ha' ? 'ha' : l === 'yo' ? 'yo' : l === 'ig' ? 'ig' : 'en';
+    [].forEach.call($('tabs').children, function (b) { b.setAttribute('aria-selected', b.dataset.l === l); b.tabIndex = b.dataset.l === l ? 0 : -1; });
+    $('h1').textContent = D.ui.title; $('lead').textContent = D.ui.lead; $('free').textContent = D.ui.free; $('draft').textContent = D.ui.draft; $('chl').textContent = D.ui.chapters; $('nowl').textContent = D.ui.now || 'Now showing';
+    document.title = D.ui.title + ' | BSOE Practical Skills';
+    var r = $('reg'); r.textContent = D.ui.register + ' ➜'; r.href = joinUrl(l); over.href = joinUrl(l); over.setAttribute('aria-label', D.ui.register);
+    $('chap').innerHTML = ''; D.chapters.forEach(function (c, i) { var b = document.createElement('button'); b.type = 'button'; b.innerHTML = '<i></i>'; b.firstChild.textContent = i + 1; b.appendChild(document.createTextNode(c)); b.onclick = function () { v.currentTime = D.scenes[i].t0 + 0.05; v.play().catch(function () {}); }; $('chap').appendChild(b); });
+    var sil = $('silent'); sil.hidden = !D.silent; sil.textContent = D.silent ? 'Preview with captions. The voice-over for this language is being added.' : '';
+    var o = D.cta; over.style.left = o.x + '%'; over.style.top = o.y + '%'; over.style.width = o.w + '%'; over.style.height = o.h + '%';
+    v.src = l + '.mp4'; v.poster = l + '.jpg';
+    var start = idx > 0 ? D.scenes[idx].t0 + 0.05 : 0;
+    v.onloadedmetadata = function () { if (start) v.currentTime = start; if (was) v.play().catch(function () {}); sync(); };
+    v.load(); sync(); if (!window.DEFAULT_LANG && location.hash !== '#' + l) history.replaceState(null, '', '#' + l);
+  }
+  function sync() {
+    var D = M[cur], i = sceneAt(v.currentTime || 0), s = D.scenes[i], on = (v.currentTime || 0) >= D.cta.from - 0.01 || v.ended;
+    over.classList.toggle('on', on);
+    $('nowt').textContent = (i + 1) + '/' + D.chapters.length + ' · ' + D.chapters[i];
+    [].forEach.call($('chap').children, function (b, k) { if (k === i) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+    var c = $('ctx'); var key = s.link + '|' + cur; if (c.dataset.k === key) return; c.dataset.k = key; c.innerHTML = '';
+    if (s.link && s.link !== 'join') { var a = document.createElement('a'); a.className = 'btn'; a.target = '_blank'; a.rel = 'noopener'; a.href = D.links[s.link]; a.textContent = (s.link === 'app' ? D.ui.open_app : D.ui.open_market) + ' ↗'; c.appendChild(a); }
+  }
+  ORDER.forEach(function (l) { var b = document.createElement('button'); b.type = 'button'; b.setAttribute('role', 'tab'); b.dataset.l = l; b.textContent = M[l].name; b.onclick = function () { if (l !== cur) setLang(l, sceneAt(v.currentTime || 0)); }; b.onkeydown = function (e) { var k = ORDER.indexOf(cur); if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { var n = ORDER[(k + (e.key === 'ArrowRight' ? 1 : ORDER.length - 1)) % ORDER.length]; setLang(n, sceneAt(v.currentTime || 0)); $('tabs').querySelector('[data-l=' + n + ']').focus(); } }; $('tabs').appendChild(b); });
+  v.addEventListener('timeupdate', sync); v.addEventListener('seeked', sync); v.addEventListener('ended', sync); v.addEventListener('play', sync);
+  var h = (location.hash || '').replace('#', ''); setLang(ORDER.indexOf(h) > -1 ? h : (ORDER.indexOf(window.DEFAULT_LANG) > -1 ? window.DEFAULT_LANG : 'en'), 0, false);
+  window.addEventListener('hashchange', function () { var x = location.hash.replace('#', ''); if (ORDER.indexOf(x) > -1 && x !== cur) setLang(x, sceneAt(v.currentTime || 0)); });
+})();
+</script>
+</body>
+</html>
