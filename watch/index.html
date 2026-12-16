@@ -63,7 +63,7 @@ footer a{color:var(--accent)}
   <p class="note warn" id="silent" hidden></p>
   <footer><span id="draft"></span><span>Registration is free. Training and the landlord service are paid, and we will contact you with details. Your details are used only to contact you about the part you choose. · British School of Outdoor Education · <a href="mailto:john@bsoedu.org">john@bsoedu.org</a></span></footer>
 </div>
-<script src="manifest.js?v=20261214c"></script>
+<script src="manifest.js?v=20261215a"></script>
 <script>
 (function () {
   var M = window.MARKET, ORDER = ['en', 'ha', 'yo', 'ig'].filter(function (l) { return M[l]; }), cur = null;
@@ -80,7 +80,7 @@ footer a{color:var(--accent)}
     $('chap').innerHTML = ''; D.chapters.forEach(function (c, i) { var b = document.createElement('button'); b.type = 'button'; b.innerHTML = '<i></i>'; b.firstChild.textContent = i + 1; b.appendChild(document.createTextNode(c)); b.onclick = function () { v.currentTime = D.scenes[i].t0 + 0.05; v.play().catch(function () {}); }; $('chap').appendChild(b); });
     var sil = $('silent'); sil.hidden = !D.silent; sil.textContent = D.silent ? 'Preview with captions. The voice-over for this language is being added.' : '';
     var o = D.cta; over.style.left = o.x + '%'; over.style.top = o.y + '%'; over.style.width = o.w + '%'; over.style.height = o.h + '%';
-    v.src = l + '.mp4?v=20261214c'; v.poster = l + '.jpg?v=20261214c';
+    v.src = l + '.mp4?v=20261215a'; v.poster = l + '.jpg?v=20261215a';
     var start = idx > 0 ? D.scenes[idx].t0 + 0.05 : 0;
     v.onloadedmetadata = function () { if (start) v.currentTime = start; if (was) v.play().catch(function () {}); sync(); };
     v.load(); sync(); if (!window.DEFAULT_LANG && location.hash !== '#' + l) history.replaceState(null, '', '#' + l);
